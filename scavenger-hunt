@@ -1,0 +1,6 @@
+mkdir gather-scavenger-hunt
+cd gather-scavenger-hunt
+git init
+echo "# Gather Scavenger Hunt" > README.md
+git add .
+git commit -m "Initial commit"
